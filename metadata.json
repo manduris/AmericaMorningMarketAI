@@ -1,0 +1,5 @@
+{
+  "name": "America Morning Market AI",
+  "description": "미국 주식 시장(S&P 500, 나스닥, 다우)의 일일 동향, 주간 흐름, 글로벌 경제 영향을 AI가 분석하여 제공하는 대시보드입니다.",
+  "requestFramePermissions": []
+}
